@@ -1,0 +1,38 @@
+# Ghostty config
+# Docs: https://ghostty.org/docs/config
+
+# Appearance
+theme = "TokyoNight Night"
+font-family = "JetBrainsMono Nerd Font"
+font-size = 14
+window-padding-x = 12
+window-padding-y = 12
+window-padding-balance = true
+background-opacity = 0.97
+background-blur = 20
+
+# Cursor
+cursor-style = bar
+cursor-style-blink = true
+
+# Window
+window-decoration = true
+macos-titlebar-style = transparent
+window-save-state = always
+confirm-close-surface = false
+
+# Scrollback
+scrollback-limit = 100000
+
+# Shell
+shell-integration = zsh
+shell-integration-features = cursor,sudo,title
+
+# Keybinds (macOS-native feel)
+keybind = cmd+t=new_tab
+keybind = cmd+w=close_surface
+keybind = cmd+shift+]=next_tab
+keybind = cmd+shift+[=previous_tab
+keybind = cmd+d=new_split:right
+keybind = cmd+shift+d=new_split:down
+keybind = cmd+k=clear_screen

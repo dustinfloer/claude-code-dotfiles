@@ -1,0 +1,5 @@
+# Personal overrides — never commit
+.zshrc.local
+
+# macOS cruft
+.DS_Store
